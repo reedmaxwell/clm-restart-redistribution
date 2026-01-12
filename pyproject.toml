@@ -47,10 +47,10 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/parflow/clm-restart-redistribution"
-Documentation = "https://github.com/parflow/clm-restart-redistribution/tree/main/docs"
-Repository = "https://github.com/parflow/clm-restart-redistribution"
-"Bug Tracker" = "https://github.com/parflow/clm-restart-redistribution/issues"
+Homepage = "https://github.com/reedmaxwell/clm-restart-redistribution"
+Documentation = "https://github.com/reedmaxwell/clm-restart-redistribution/tree/main/docs"
+Repository = "https://github.com/reedmaxwell/clm-restart-redistribution"
+"Bug Tracker" = "https://github.com/reedmaxwell/clm-restart-redistribution/issues"
 ParFlow = "https://github.com/parflow/parflow"
 
 [project.scripts]

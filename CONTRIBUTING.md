@@ -43,13 +43,13 @@ There are many ways to contribute:
 
 2. **Clone your fork**:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/clm-restart-redistribution.git
+   git clone git@github.com:YOUR_USERNAME/clm-restart-redistribution.git
    cd clm-restart-redistribution
    ```
 
 3. **Add upstream remote**:
    ```bash
-   git remote add upstream https://github.com/parflow/clm-restart-redistribution.git
+   git remote add upstream git@github.com:reedmaxwell/clm-restart-redistribution.git
    ```
 
 4. **Install dependencies**:
@@ -312,7 +312,7 @@ The Python port was developed by the ParFlow Community in 2025, maintaining full
 
 ### Contributors
 
-Thank you to all contributors! See the [GitHub contributors page](https://github.com/parflow/clm-restart-redistribution/graphs/contributors) for a complete list.
+Thank you to all contributors! See the [GitHub contributors page](https://github.com/reedmaxwell/clm-restart-redistribution/graphs/contributors) for a complete list.
 
 ## Questions?
 

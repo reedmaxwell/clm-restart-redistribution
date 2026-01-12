@@ -28,7 +28,7 @@ This Python version maintains 100% compatibility with the original Fortran imple
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/clm-restart-redistribution.git
+git clone git@github.com:reedmaxwell/clm-restart-redistribution.git
 cd clm-restart-redistribution
 
 # No installation required - pure Python implementation
@@ -174,7 +174,7 @@ If you use this tool in your research, please cite:
   title = {CLM Restart Redistribution Tool},
   author = {Yang, Chen and ParFlow Community},
   year = {2025},
-  url = {https://github.com/parflow/clm-restart-redistribution},
+  url = {https://github.com/reedmaxwell/clm-restart-redistribution},
   note = {Python implementation of the original Fortran code by Chen Yang (2019)}
 }
 ```
