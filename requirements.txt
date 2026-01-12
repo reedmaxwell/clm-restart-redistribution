@@ -1,0 +1,9 @@
+# Core dependencies
+numpy>=1.19.0
+
+# Optional dependencies for visualization
+matplotlib>=3.3.0
+
+# Development dependencies (optional)
+pytest>=6.0.0
+pytest-cov>=2.10.0

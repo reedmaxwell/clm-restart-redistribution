@@ -1,0 +1,13 @@
+41 41   nx and ny
+4 4     old P and Q
+6 6     new P and Q
+7 7 7 7 7 6   new topology in x direction
+7 7 7 7 7 6   new topology in y direction
+'clm.rst.'    name of the restart files
+0             time of the restart files
+
+I don't know how to directly get the topology in lines
+4 and 5. I got them by running a simulation with P=Q=6
+for a very short period (for example, only one time step).
+Then I read the topology from the generated pfb file of 
+pressure head or restart files.

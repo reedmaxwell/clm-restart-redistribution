@@ -1,0 +1,87 @@
+[build-system]
+requires = ["setuptools>=45", "wheel", "setuptools_scm[toml]>=6.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clm-restart-redistribution"
+version = "1.0.0"
+description = "Redistribute CLM restart files between different processor topologies"
+readme = "README.md"
+authors = [
+    {name = "Chen Yang", email = "chen.yang@example.com"},
+    {name = "ParFlow Community", email = "parflow@parflow.org"},
+]
+maintainers = [
+    {name = "ParFlow Community", email = "parflow@parflow.org"},
+]
+license = {text = "LGPL-2.1-or-later"}
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Hydrology",
+    "Topic :: Scientific/Engineering :: Atmospheric Science",
+    "License :: OSI Approved :: GNU Lesser General Public License v2 or later (LGPLv2+)",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.6",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: OS Independent",
+]
+keywords = ["parflow", "clm", "restart", "redistribution", "hydrology", "land-model"]
+requires-python = ">=3.6"
+dependencies = [
+    "numpy>=1.19.0",
+]
+
+[project.optional-dependencies]
+viz = [
+    "matplotlib>=3.3.0",
+]
+dev = [
+    "pytest>=6.0.0",
+    "pytest-cov>=2.10.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/parflow/clm-restart-redistribution"
+Documentation = "https://github.com/parflow/clm-restart-redistribution/tree/main/docs"
+Repository = "https://github.com/parflow/clm-restart-redistribution"
+"Bug Tracker" = "https://github.com/parflow/clm-restart-redistribution/issues"
+ParFlow = "https://github.com/parflow/parflow"
+
+[project.scripts]
+clm-restart-redist = "src.clm_restart:main"
+
+[tool.setuptools]
+packages = ["src"]
+
+[tool.setuptools.package-data]
+"*" = ["examples/*.txt", "examples/sample_data/old_restart/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"
+python_functions = "test_*"
+addopts = "-v --cov=src --cov-report=html --cov-report=term"
+
+[tool.black]
+line-length = 100
+target-version = ['py36', 'py37', 'py38', 'py39', 'py310', 'py311']
+include = '\.pyi?$'
+extend-exclude = '''
+/(
+  # directories
+  \.eggs
+  | \.git
+  | \.hg
+  | \.mypy_cache
+  | \.tox
+  | \.venv
+  | build
+  | dist
+)/
+'''
